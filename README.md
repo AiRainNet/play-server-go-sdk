@@ -10,17 +10,17 @@
 
 ## 安装
 
-独立 Go module（module 路径 `oyplay.dev/serversdk`，包名 `oyplay`），按你的项目习惯引入即可，例如：
+独立 Go module（module 路径 `github.com/AiRainNet/play-server-go-sdk`，包名 `oyplay`），按你的项目习惯引入即可，例如：
 
 ```bash
-go get oyplay.dev/serversdk
+go get github.com/AiRainNet/play-server-go-sdk
 ```
 
 也可以直接把本目录作为本地依赖：
 
 ```bash
-go mod edit -replace oyplay.dev/serversdk=<本目录路径>
-go get oyplay.dev/serversdk
+go mod edit -replace github.com/AiRainNet/play-server-go-sdk=<本目录路径>
+go get github.com/AiRainNet/play-server-go-sdk
 ```
 
 ## 密钥准备
@@ -49,7 +49,7 @@ import (
 	"log"
 	"time"
 
-	oyplay "oyplay.dev/serversdk"
+	oyplay "github.com/AiRainNet/play-server-go-sdk"
 )
 
 func main() {
